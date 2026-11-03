@@ -51,3 +51,7 @@ The `Deploy Jekyll site to Pages` workflow (`.github/workflows/pages.yml`) build
 ## Random Notes
 #### About Editing Gem files
 Named volume for installed gems (seeded from the image on first use). Run `docker compose down -v` after changing the Gemfile to refresh it.
+
+### About drafts
+
+`_drafts/` articles are never published on build & deploy
