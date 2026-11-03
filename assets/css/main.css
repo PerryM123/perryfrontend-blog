@@ -1,0 +1,60 @@
+:root {
+  --bg: #fff;
+  --fg: #222;
+  --muted: #666;
+  --link: #0b5fff;
+  --border: #e5e5e5;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #151515; --fg: #e6e6e6; --muted: #999; --link: #7aa7ff; --border: #333; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0 auto;
+  max-width: 42rem;
+  padding: 0 1rem;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: var(--link); }
+.site-header, .site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 1.5rem 0;
+}
+.site-header { border-bottom: 1px solid var(--border); }
+.site-footer { border-top: 1px solid var(--border); margin-top: 3rem; color: var(--muted); font-size: .9rem; }
+.site-title { font-weight: 700; font-size: 1.2rem; color: var(--fg); text-decoration: none; }
+nav a { margin-left: 1rem; }
+.meta { color: var(--muted); font-size: .9rem; margin-top: -.5rem; }
+.post-list { list-style: none; padding: 0; }
+.post-list li { margin: 0 0 1.25rem; }
+.post-list time { color: var(--muted); font-size: .9rem; display: block; }
+pre, code { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .92em; }
+pre { overflow-x: auto; padding: 1rem; border: 1px solid var(--border); border-radius: 6px; }
+img { max-width: 100%; height: auto; }
+
+/* Syntax highlighting within the code blocks */
+:root {
+  --tok-comment: #6a737d;
+  --tok-keyword: #d73a49;
+  --tok-string: #067d17;
+  --tok-number: #005cc5;
+  --tok-name: #6f42c1;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tok-comment: #8b949e;
+    --tok-keyword: #ff7b72;
+    --tok-string: #a5d6ff;
+    --tok-number: #79c0ff;
+    --tok-name: #d2a8ff;
+  }
+}
+.highlight .c, .highlight .c1, .highlight .cm, .highlight .cs { color: var(--tok-comment); font-style: italic; }
+.highlight .k, .highlight .kd, .highlight .kn, .highlight .kr, .highlight .kc, .highlight .kt, .highlight .ow { color: var(--tok-keyword); }
+.highlight .s, .highlight .s1, .highlight .s2, .highlight .sb, .highlight .sr, .highlight .dl { color: var(--tok-string); }
+.highlight .m, .highlight .mi, .highlight .mf, .highlight .mh, .highlight .il { color: var(--tok-number); }
+.highlight .nf, .highlight .nc, .highlight .nb, .highlight .nt { color: var(--tok-name); }

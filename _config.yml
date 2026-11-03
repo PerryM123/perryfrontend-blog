@@ -1,0 +1,27 @@
+title: PerryFrontend
+description: Perry's blog.
+author:
+  name: Perry
+
+url: "https://perryfrontend.com"
+baseurl: ""
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+include:
+  - CNAME
+
+exclude:
+  - Dockerfile
+  - docker-compose.yml
+  - Makefile
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
