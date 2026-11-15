@@ -6,7 +6,7 @@ permalink: /about-me/
 
 # About Me
 
-Hi, I'm a full stack engineer from New York who loves frontend development.
+Hi, I'm a full stack engineer from New York who loves frontend development. This blog site will mostly just be my random thoughts.
 
 **Socials**
 
