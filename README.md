@@ -8,10 +8,10 @@ Personal blog built with [Jekyll](https://jekyllrb.com/), written in Markdown, h
 > Requires Docker
 
 ```sh
-make serve
+make up
 ```
 
-Open <http://localhost:4000>. Livereload is on, and drafts are included. The first run builds the image and caches gems in a named Docker volume (`bundle`). After changing the `Gemfile`, run `docker compose down -v && make serve`.
+Open <http://localhost:4000>. Livereload is on, and drafts are included. The first run builds the image and caches gems in a named Docker volume (`bundle`). After changing the `Gemfile`, run `docker compose down -v && make up`.
 
 Other targets:
 
