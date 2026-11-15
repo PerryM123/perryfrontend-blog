@@ -52,6 +52,15 @@ The `Deploy Jekyll site to Pages` workflow (`.github/workflows/pages.yml`) build
 #### About Editing Gem files
 Named volume for installed gems (seeded from the image on first use). Run `docker compose down -v` after changing the Gemfile to refresh it.
 
+#### Deploy fails with "Your bundle only supports platforms"
+`Gemfile.lock` must list the GitHub runner platform (`x86_64-linux`) as well as the local one (`aarch64-linux-gnu`). Check with `grep -A3 PLATFORMS Gemfile.lock`. If `x86_64-linux` is missing (e.g. the lockfile was regenerated from scratch), run this and commit `Gemfile.lock`:
+
+```sh
+docker run --rm -v "$PWD":/srv/jekyll -w /srv/jekyll ruby:3.3 bundle lock --add-platform x86_64-linux
+```
+
+Docker is used because the system Ruby on macOS is too old for the lockfile's Bundler version. This is not needed when editing the workflow `.yml`.
+
 ### About drafts
 
 `_drafts/` articles are never published on build & deploy
