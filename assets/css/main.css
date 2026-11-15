@@ -21,12 +21,14 @@ a { color: var(--link); }
 .site-header, .site-footer {
   display: flex;
   justify-content: space-between;
-  align-items: baseline;
+  align-items: center;
   padding: 1.5rem 0;
 }
 .site-header { border-bottom: 1px solid var(--border); }
 .site-footer { border-top: 1px solid var(--border); margin-top: 3rem; color: var(--muted); font-size: .9rem; }
 .site-title { font-weight: 700; font-size: 1.2rem; color: var(--fg); text-decoration: none; }
+.site-title { display: inline-flex; align-items: center; gap: .6rem; }
+.site-logo { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
 nav a { margin-left: 1rem; }
 .meta { color: var(--muted); font-size: .9rem; margin-top: -.5rem; }
 .post-list { list-style: none; padding: 0; }
